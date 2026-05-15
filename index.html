@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Изучайте восточный армянский язык с нуля до уровня B2. Уроки, тесты, карточки слов. Полностью бесплатно.">
+  <title>АйерПро — Учим армянский язык с нуля</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SIDEBAR OVERLAY (mobile) -->
+<div class="sidebar-overlay" id="sidebarOverlay" onclick="closeMobileSidebar()"></div>
+
+<!-- APP LAYOUT -->
+<div class="app-layout">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <div class="sidebar-logo-icon">🇦🇲</div>
+      <div class="sidebar-logo-text">
+        <div class="sidebar-logo-title">АйерПро</div>
+        <div class="sidebar-logo-sub">Армянский язык · A0–B2</div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Навигация</div>
+
+      <div class="nav-item active" data-page="home" onclick="navigateTo('home')">
+        <span class="nav-icon">🏠</span>
+        <span>Главная</span>
+      </div>
+
+      <div class="nav-item" data-page="levels" onclick="navigateTo('levels')">
+        <span class="nav-icon">📚</span>
+        <span>Все уровни</span>
+        <span class="nav-badge">5</span>
+      </div>
+
+      <div class="nav-item" data-page="flashcards" onclick="navigateTo('flashcards')">
+        <span class="nav-icon">🃏</span>
+        <span>Карточки слов</span>
+      </div>
+
+      <div class="nav-item" data-page="dictionary" onclick="navigateTo('dictionary')">
+        <span class="nav-icon">📖</span>
+        <span>Словарь</span>
+      </div>
+
+      <div class="nav-item" data-page="progress" onclick="navigateTo('progress')">
+        <span class="nav-icon">📊</span>
+        <span>Мой прогресс</span>
+      </div>
+
+      <div class="nav-section-label" style="margin-top: 16px;">Уровни</div>
+
+      <div class="nav-item" onclick="navigateTo('level-detail', 'a0')">
+        <span class="nav-icon" style="color: #a78bfa;">A0</span>
+        <span>С нуля</span>
+      </div>
+
+      <div class="nav-item" onclick="navigateTo('level-detail', 'a1')">
+        <span class="nav-icon" style="color: #63b3ed;">A1</span>
+        <span>Начинающий</span>
+      </div>
+
+      <div class="nav-item" onclick="navigateTo('level-detail', 'a2')">
+        <span class="nav-icon" style="color: #68d391;">A2</span>
+        <span>Элементарный</span>
+      </div>
+
+      <div class="nav-item" onclick="navigateTo('level-detail', 'b1')">
+        <span class="nav-icon" style="color: #f6ad55;">B1</span>
+        <span>Средний</span>
+      </div>
+
+      <div class="nav-item" onclick="navigateTo('level-detail', 'b2')">
+        <span class="nav-icon" style="color: #fc8181;">B2</span>
+        <span>Выше среднего</span>
+      </div>
+    </nav>
+
+    <div class="sidebar-progress">
+      <div class="progress-label">
+        <span>Общий прогресс</span>
+        <strong id="sidebarProgressLabel">0%</strong>
+      </div>
+      <div class="progress-bar-wrap">
+        <div class="progress-bar-fill" id="sidebarProgressFill" style="width: 0%"></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============ MAIN CONTENT ============ -->
+  <main class="main-content">
+
+    <!-- TOP NAVBAR -->
+    <header class="top-navbar">
+      <div class="navbar-left">
+        <button class="hamburger-btn" onclick="toggleMobileSidebar()" aria-label="Меню">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="19" y2="6"/>
+            <line x1="3" y1="12" x2="19" y2="12"/>
+            <line x1="3" y1="18" x2="19" y2="18"/>
+          </svg>
+        </button>
+        <div class="navbar-breadcrumb" id="breadcrumb">
+          <span>Главная</span>
+        </div>
+      </div>
+      <div class="navbar-right">
+        <div class="navbar-stat">
+          📚 Уроков: <strong id="navCompletedStat">0</strong>
+        </div>
+        <div class="navbar-stat" style="display: flex;">
+          🇦🇲 Армянский
+        </div>
+      </div>
+    </header>
+
+    <!-- PAGE CONTENT -->
+    <div id="mainContent">
+      <!-- Rendered by JavaScript -->
+    </div>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
